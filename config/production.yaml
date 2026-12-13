@@ -1,0 +1,12 @@
+source:
+  host: folio-rpt.sandschina.com
+  port: 1433
+  database: FolioReporting
+  username: svc_folio_export
+  password: SYNTHETIC-kOQFZzJcpzPEtyTKXnj65l7y
+target:
+  host: fdw-ingest.sandschina.com
+  path: /ingest/folio/daily
+schedule:
+  run_at: "02:30"
+  timezone: Asia/Macau
