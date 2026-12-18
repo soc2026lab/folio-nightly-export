@@ -12,3 +12,4 @@ folio database (port 1433), and loads the files into the warehouse ingest host
 To deploy a new version, install the packages in `requirements.txt` on the batch
 host and replace `export.py`. If the finance team reports a missing day, re-run
 the job with the date as the first argument.
+Last reviewed: 2026-12-18
